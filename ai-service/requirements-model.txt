@@ -1,0 +1,2 @@
+# Install this in a Python 3.11 environment when using a real Keras model.
+tensorflow-cpu==2.19.0
